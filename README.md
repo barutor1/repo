@@ -11,14 +11,14 @@ Only files that the spreadsheets reference are kept.
 
 | Folder | Contents | Files |
 |---|---|---|
-| `icons/mdi` | Material Design Icons used for types, categories and headers | 1081 |
+| `icons/mdi` | Material Design Icons used for types, categories and headers | 1079 |
 | `icons/material` | Google Material icons | 109 |
 | `icons/iconify` | Other Iconify icon sets | 36 |
 | `icons/logos` | Brand, app, game series and franchise logos | 442 |
 | `icons/favicons` | Website favicons | 455 |
 | `icons/apps` | App icons | 76 |
 | `icons/games` | Game and fangame covers, thumbnails and art | 707 |
-| `icons/mods/minecraft` | Minecraft mod, item and block icons | 1699 |
+| `icons/mods/minecraft` | Minecraft mod, item and block icons | 1701 |
 | `icons/mods/gmod` | Garry's Mod addon and collection thumbnails | 12 |
 | `icons/mods/tf2` | Team Fortress 2 item icons | 20 |
 | `icons/products` | Product photos (Wishlist, Inventory) | 1006 |
