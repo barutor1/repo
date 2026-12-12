@@ -17,7 +17,7 @@ Only files that the spreadsheets reference are kept.
 | `icons/logos` | Brand, app, game series and franchise logos | 442 |
 | `icons/favicons` | Website favicons | 455 |
 | `icons/apps` | App icons | 76 |
-| `icons/games` | Game and fangame covers, thumbnails and art | 707 |
+| `icons/games` | Game and fangame covers, thumbnails and art | 693 |
 | `icons/mods/minecraft` | Minecraft mod, item and block icons | 1701 |
 | `icons/mods/gmod` | Garry's Mod addon and collection thumbnails | 12 |
 | `icons/mods/tf2` | Team Fortress 2 item icons | 20 |
