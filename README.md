@@ -11,17 +11,18 @@ Only files that the spreadsheets reference are kept.
 
 | Folder | Contents | Files |
 |---|---|---|
-| `icons/mdi` | Material Design Icons used for types, categories and headers | 1080 |
+| `icons/mdi` | Material Design Icons used for types, categories and headers | 1081 |
 | `icons/material` | Google Material icons | 109 |
 | `icons/iconify` | Other Iconify icon sets | 36 |
-| `icons/logos` | Brand, app, game series and franchise logos | 441 |
+| `icons/logos` | Brand, app, game series and franchise logos | 442 |
 | `icons/favicons` | Website favicons | 455 |
 | `icons/apps` | App icons | 76 |
 | `icons/games` | Game and fangame covers, thumbnails and art | 707 |
 | `icons/mods/minecraft` | Minecraft mod, item and block icons | 1699 |
 | `icons/mods/gmod` | Garry's Mod addon and collection thumbnails | 12 |
 | `icons/mods/tf2` | Team Fortress 2 item icons | 20 |
-| `icons/products` | Product photos (Wishlist, Inventory) | 1012 |
+| `icons/products` | Product photos (Wishlist, Inventory) | 1006 |
+| `icons/projects` | School art and design projects (Assessments) | 8 |
 | `icons/places` | Places (Notes) | 20 |
 | `icons/media` | Song and media artwork (Media, Lyrics) | 22 |
 | `icons/deltarune` | Deltarune assets | 4 |
@@ -29,7 +30,7 @@ Only files that the spreadsheets reference are kept.
 | `icons/avatars/discord` | Discord profile pictures | 6 |
 | `icons/flags` | Country flags | 46 |
 | `icons/colors` | Color swatches | 14 |
-| `icons/misc` | Everything else | 38 |
+| `icons/misc` | Everything else | 37 |
 
 ## Naming
 
