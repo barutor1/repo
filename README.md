@@ -11,26 +11,27 @@ Only files that the spreadsheets reference are kept.
 
 | Folder | Contents | Files |
 |---|---|---|
-| `icons/mdi` | Material Design Icons used for types, categories and headers | 1079 |
+| `icons/mdi` | Material Design Icons used for types, categories and headers | 1094 |
 | `icons/material` | Google Material icons | 109 |
 | `icons/iconify` | Other Iconify icon sets | 36 |
-| `icons/logos` | Brand, app, game series and franchise logos | 442 |
-| `icons/favicons` | Website favicons | 455 |
+| `icons/logos` | Brand, company, app, game series and franchise logos | 575 |
+| `icons/favicons` | Website favicons (brands without a logo) | 928 |
 | `icons/apps` | App icons | 76 |
-| `icons/games` | Game and fangame covers, thumbnails and art | 693 |
-| `icons/mods/minecraft` | Minecraft mod, item and block icons | 1701 |
-| `icons/mods/gmod` | Garry's Mod addon and collection thumbnails | 12 |
-| `icons/mods/tf2` | Team Fortress 2 item icons | 20 |
-| `icons/products` | Product photos (Wishlist, Inventory) | 1006 |
-| `icons/projects` | School art and design projects (Assessments) | 8 |
+| `icons/games` | Game and fangame covers, thumbnails and art | 1139 |
+| `icons/games/bl` | Backloggd game covers (Series latest/top) | 446 |
+| `icons/mods` | Minecraft, Garry's Mod and TF2 mod icons | 1733 |
+| `icons/minecraft` | Minecraft dependency icons (Modrinth) | 241 |
+| `icons/products` | Product photos (Wishlist, Tech, Inventory) | 1006 |
+| `icons/projects` | School art and design projects (Work) | 8 |
 | `icons/places` | Places (Notes) | 20 |
 | `icons/media` | Song and media artwork (Media, Lyrics) | 22 |
 | `icons/deltarune` | Deltarune assets | 4 |
-| `icons/avatars/steam` | Steam profile pictures (Profiles) | 464 |
-| `icons/avatars/discord` | Discord profile pictures | 6 |
+| `icons/avatars` | Profile pictures (Steam, YouTube, GitHub, SoundCloud, mod authors) | 1787 |
 | `icons/flags` | Country flags | 46 |
 | `icons/colors` | Color swatches | 14 |
 | `icons/misc` | Everything else | 37 |
+
+All icons are square PNGs (at least 256 px, transparent padding, original proportions kept) so they render sharp and the same size with `=IMAGE(url,4,18,18)`.
 
 ## Naming
 
