@@ -11,7 +11,7 @@ Only files that the spreadsheets reference are kept.
 
 | Folder | Contents | Files |
 |---|---|---|
-| `icons/mdi` | Material Design Icons used for types, categories and headers | 1094 |
+| `icons/mdi` | Material Design Icons used for types, categories and headers | 1101 |
 | `icons/material` | Google Material icons | 109 |
 | `icons/iconify` | Other Iconify icon sets | 36 |
 | `icons/logos` | Brand, company, app, game series and franchise logos | 575 |
@@ -26,7 +26,7 @@ Only files that the spreadsheets reference are kept.
 | `icons/places` | Places (Notes) | 20 |
 | `icons/media` | Song and media artwork (Media, Lyrics) | 22 |
 | `icons/deltarune` | Deltarune assets | 4 |
-| `icons/avatars` | Profile pictures (Steam, YouTube, GitHub, SoundCloud, mod authors) | 1787 |
+| `icons/avatars` | Profile pictures (Steam, YouTube, GitHub, SoundCloud, mod authors) | 1788 |
 | `icons/flags` | Country flags | 46 |
 | `icons/colors` | Color swatches | 14 |
 | `icons/misc` | Everything else | 37 |
