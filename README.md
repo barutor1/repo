@@ -1,8 +1,8 @@
-# repo
+# sheets-icons
 
 Icon and image assets for the "Sheets" and "Reactions" Google Sheets.
 Every file is a PNG served through raw URLs, for example
-`https://raw.githubusercontent.com/barutor1/repo/main/icons/mdi/palette.png`
+`https://raw.githubusercontent.com/barutor1/sheets-icons/main/icons/mdi/palette.png`
 inside `=IMAGE(...)`.
 
 Only files that the spreadsheets reference are kept.
